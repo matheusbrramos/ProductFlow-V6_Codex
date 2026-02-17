@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Build / logs
+dist/
+build/
+*.log
+
+# Local runtime state (do not publish)
+.context/
+.productflow/
+docs/discovery/
+docs/research/
+docs/prd/
+docs/sales/
+docs/reviews/
+docs/stories/
+docs/briefings/
+
+# Accidental folder created by brace expansion
+{.context,docs/
